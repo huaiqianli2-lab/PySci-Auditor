@@ -68,3 +68,9 @@ packages = ["src/pysci_auditor"]
 testpaths = ["tests"]
 asyncio_mode = "auto"
 asyncio_default_fixture_loop_scope = "function"
+
+[tool.basedpyright]
+typeCheckingMode = "standard"
+pythonVersion = "3.12"
+include = ["src/pysci_auditor/core", "src/pysci_auditor/config.py", "src/pysci_auditor/memory"]
+
