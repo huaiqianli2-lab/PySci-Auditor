@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img">
+  <title>PySci-Auditor</title>
+  <defs>
+    <linearGradient id="ca-bg" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#064E3B"/>
+      <stop offset="55%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="ca-shield" x1="64" y1="24" x2="64" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D1FAE5"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="108" height="108" rx="24" fill="url(#ca-bg)"/>
+  <rect x="11" y="11" width="106" height="106" rx="23" fill="none" stroke="#6EE7B7" stroke-opacity="0.35" stroke-width="2"/>
+  <!-- Verification shield -->
+  <path d="M 64 25 L 94 36 V 60 C 94 80 80 94 64 103 C 48 94 34 80 34 60 V 36 Z" fill="url(#ca-shield)"/>
+  <!-- Inner dark core for crisp contrast -->
+  <path d="M 64 33 L 86 41 V 59 C 86 74 76 85 64 93 C 52 85 42 74 42 59 V 41 Z" fill="#064E3B"/>
+  <!-- Code brackets & verified checkmark -->
+  <path d="M 50 53 L 44 59 L 50 65" fill="none" stroke="#6EE7B7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 78 53 L 84 59 L 78 65" fill="none" stroke="#6EE7B7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 54 61 L 61 68 L 75 52" fill="none" stroke="#34D399" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

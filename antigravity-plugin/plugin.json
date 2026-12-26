@@ -1,0 +1,12 @@
+{
+  "name": "pysci-auditor",
+  "displayName": "PySci-Auditor",
+  "version": "0.1.0",
+  "description": "Strictly read-only two-layer Python code auditor (Ruff --no-fix, BasedPyright, built-in AST + scientific/ML/robotics-simulation silent-bug probes in a bwrap sandbox) that returns structured evidence for LLM triage and never modifies user code.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Check ruff, basedpyright, bwrap sandbox, PyTorch CPU gradient, and lightweight simulation runtime status (read-only)",
+    "Run a full read-only two-layer Python audit (supports git_diff_only) and verify which findings are real without editing code",
+    "Audit a PyTorch, NumPy, or robotics simulation script statically for silent bugs without executing or modifying any code"
+  ]
+}

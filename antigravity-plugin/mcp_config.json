@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "pysci-auditor": {
+      "command": "pysci-auditor-mcp",
+      "args": [],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}
