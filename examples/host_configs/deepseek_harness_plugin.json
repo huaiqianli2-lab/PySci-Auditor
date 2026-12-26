@@ -1,0 +1,13 @@
+{
+  "plugin": "pysci-auditor",
+  "mode": "read_only_audit_and_llm_triage",
+  "runtime": "cordis-mcp",
+  "stdio_command": "/path/to/PySci-Auditor/.venv/bin/pysci-auditor-mcp",
+  "prefix_cache_zones": [
+    "zone1_static",
+    "zone2_deferred_tools",
+    "zone3_semi_static",
+    "zone4_dynamic"
+  ],
+  "shared_ledger": "/path/to/PySci-Auditor/data/auditor_ledger.db"
+}

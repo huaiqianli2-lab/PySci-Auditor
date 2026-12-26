@@ -1,0 +1,9 @@
+{
+  "name": "PySci-Auditor",
+  "mode": "read_only_audit_and_llm_triage",
+  "transport": "streamable_http",
+  "start_command": "/path/to/PySci-Auditor/.venv/bin/pysci-auditor-mcp --transport streamable-http --port 8766",
+  "local_bind": "http://127.0.0.1:8766/mcp",
+  "endpoint_example": "https://<your-secure-tunnel>/mcp",
+  "notes": "Strictly read-only two-layer diagnostics (Ruff/BasedPyright + scientific silent-bug probes). Default port 8766."
+}

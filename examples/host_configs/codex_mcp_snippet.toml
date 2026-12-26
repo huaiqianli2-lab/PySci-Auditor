@@ -1,0 +1,7 @@
+# Append to ~/.codex/config.toml to connect PySci-Auditor (read-only two-layer Python auditor)
+[mcp_servers.pysci_auditor]
+command = "/path/to/PySci-Auditor/.venv/bin/pysci-auditor-mcp"
+args = []
+
+[mcp_servers.pysci_auditor.env]
+PYTHONUNBUFFERED = "1"
