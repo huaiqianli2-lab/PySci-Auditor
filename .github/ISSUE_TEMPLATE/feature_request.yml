@@ -1,0 +1,24 @@
+name: Feature Request
+description: Propose a new silent-bug rule, simulation ecosystem contract, or MCP workflow improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What silent bug or review gap are you trying to catch?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Design
+      description: Describe the static AST heuristic, dynamic probe, or configuration change. Remember PySci-Auditor stays strictly read-only.
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Positive & Negative Code Examples
+      render: python

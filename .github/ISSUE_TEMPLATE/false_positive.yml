@@ -1,0 +1,26 @@
+name: False Positive Report
+description: Report a noisy alert or false positive emitted by Layer 1 or Layer 2.
+title: "[False Positive]: "
+labels: ["false-positive"]
+body:
+  - type: input
+    id: rule_id
+    attributes:
+      label: Rule ID / Category
+      placeholder: e.g. SCI_AUTOGRAD_BREAKAGE or B033
+    validations:
+      required: true
+  - type: textarea
+    id: snippet
+    attributes:
+      label: Code Snippet Triggering the Alert
+      render: python
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Why This Is Safe
+      description: Explain why the pattern cannot trigger a real bug at runtime.
+    validations:
+      required: true
