@@ -1,0 +1,45 @@
+name: Bug Report
+description: Report a crash, incorrect finding, or unexpected sandbox behavior in PySci-Auditor.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug! PySci-Auditor is strictly read-only and never edits user code.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Description
+      description: Clear summary of what happened vs. what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal Reproducible Example
+      description: Minimal Python snippet (please redact secrets or private paths).
+      render: python
+    validations:
+      required: true
+  - type: dropdown
+    id: layer
+    attributes:
+      label: Affected Layer / Engine
+      options:
+        - Layer 1 (ruff / basedpyright / built-in AST)
+        - Layer 2A (static_ast silent-bug rules)
+        - Layer 2B (bwrap sandbox / dynamic micro-probes)
+        - MCP server / host configuration
+        - Triage memory (record_triage_feedback / Auto Dream)
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      placeholder: |
+        - OS: Ubuntu 24.04
+        - Python: 3.12
+        - PySci-Auditor version: 0.4.0
+        - bwrap version / status: ok (0.13.0) / missing

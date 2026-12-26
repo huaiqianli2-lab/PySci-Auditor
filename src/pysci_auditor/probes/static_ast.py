@@ -198,10 +198,10 @@ def _collect_target_training_loops(stmts: list[ast.stmt]) -> list[ast.For]:
                 )
                 if has_bw:
                     found.append(stmt)
-        elif hasattr(stmt, "body") and isinstance(getattr(stmt, "body"), list):
-            found.extend(_collect_target_training_loops(getattr(stmt, "body")))
-        if hasattr(stmt, "orelse") and isinstance(getattr(stmt, "orelse"), list):
-            found.extend(_collect_target_training_loops(getattr(stmt, "orelse")))
+        elif hasattr(stmt, "body") and isinstance(stmt.body, list):  # type: ignore[attr-defined]
+            found.extend(_collect_target_training_loops(stmt.body))  # type: ignore[attr-defined]
+        if hasattr(stmt, "orelse") and isinstance(stmt.orelse, list):  # type: ignore[attr-defined]
+            found.extend(_collect_target_training_loops(stmt.orelse))  # type: ignore[attr-defined]
     return found
 
 

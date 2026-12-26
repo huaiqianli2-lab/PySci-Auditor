@@ -123,7 +123,7 @@ class VerifiedExperienceStore:
                 """,
                 (channel, category, title, fingerprint, reason[:300], "", score, now),
             )
-            return int(cur.lastrowid)
+            return int(cur.lastrowid) if cur.lastrowid is not None else 0
 
     def get_suppressed_fingerprints(self) -> set[str]:
         """Return all fingerprints marked as confirmed false positives (M-)."""
