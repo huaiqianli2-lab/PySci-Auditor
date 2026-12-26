@@ -3,4 +3,4 @@
 from pysci_auditor.config import DEFAULT_CONFIG, AppConfig
 
 __all__ = ["AppConfig", "DEFAULT_CONFIG"]
-__version__ = "0.2.0"
+__version__ = "0.3.0"
